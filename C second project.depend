@@ -1,0 +1,20 @@
+# depslib dependency file v1.0
+1779296048 source:c:\users\user\documents\c second project\question1.c
+	<stdio.h>
+
+1779301566 source:c:\users\user\documents\c second project\quection4.c
+	<stdio.h>
+
+1779301988 source:c:\users\user\documents\c second project\quection5.c
+	<stdio.h>
+
+1779302187 source:c:\users\user\documents\c second project\quection6.c
+	<stdio.h>
+
+1779302699 source:c:\users\user\documents\c second project\quection9.c
+	<stdio.h>
+
+1779302880 source:c:\users\user\documents\c second project\quection10.c
+	<stdio.h>
+	<math.h>
+
